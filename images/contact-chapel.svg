@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1B2A"/>
+      <stop offset="100%" stop-color="#1A3048"/>
+    </linearGradient>
+    <pattern id="grain" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none"/>
+      <circle cx="20" cy="20" r="0.6" fill="rgba(255,255,255,0.04)"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#grain)"/>
+  <g transform="translate(600.0,382.0)" opacity="0.9">
+    <path d="M-3,-30 L3,-30 L3,-22 L9,-22 L9,-16 L3,-16 L3,30 L-3,30 L-3,-16 L-9,-16 L-9,-22 L-3,-22 Z" fill="#B8860B" opacity="0.85" transform="scale(0.9)"/>
+  </g>
+  <text x="50%" y="438.0" font-family="Arial, sans-serif" font-size="15" fill="#F5E6A3" text-anchor="middle" letter-spacing="2" opacity="0.85">VISIT US IN HO</text>
+  <text x="50%" y="782" font-family="Arial, sans-serif" font-size="10.5" fill="rgba(255,255,255,0.4)" text-anchor="middle" letter-spacing="1">REPLACE WITH YOUR PHOTO &#8212; SAME FILENAME</text>
+</svg>

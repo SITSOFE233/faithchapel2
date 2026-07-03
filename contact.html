@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Faith Chapel | Ho/Titrinu, Ghana</title>
+  <meta name="description" content="Get in touch with Grace Chapel in Ho, Ghana. Call 0249 162 440, send a message, or visit us Wednesday, Friday and Sunday from 7:30–8:30 PM.">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-brand">Faith Chapel<span>Ho, Ghana &middot; GEC</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </nav>
+
+
+  <section class="hero hero-small">
+    <img src="images/contact-chapel.svg" alt="Faith Chapel building in Ho/Titrinu" class="hero-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Get In Touch</div>
+      <h1>Contact Faith Chapel</h1>
+      <p>We would love to hear from you. Reach out for prayer requests, enquiries, or to plan your first visit.</p>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="contact-grid">
+      <div>
+        <div class="gold-rule" style="margin:0 0 1.5rem"></div>
+        <h2 style="font-size:1.3rem;color:var(--navy);margin-bottom:1.5rem;font-family:Arial,sans-serif">Reach Us Directly</h2>
+
+        <div class="contact-info-item">
+          <i class="ti ti-phone ci-icon" aria-hidden="true"></i>
+          <div><h4>Phone</h4><p><a href="tel:0544 016 860">0544 016 860</a></p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="ti ti-map-pin ci-icon" aria-hidden="true"></i>
+          <div><h4>Location</h4><p>Ho/Titrinu, Volta Region, Ghana</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="ti ti-clock ci-icon" aria-hidden="true"></i>
+          <div><h4>Service Times</h4><p>Wed, Thur,Fri &amp; Sun &middot; 7:00PM &ndash; 8:30 PM and 8:30 AM &ndash;11:30 PM for Sunday and open heaven Hour Services</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="ti ti-user ci-icon" aria-hidden="true"></i>
+          <div><h4>Lead Pastor</h4><p>Rev. Raphael. Ledo</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="ti ti-user ci-icon" aria-hidden="true"></i>
+          <div><h4>Caterchist</h4><p>Mr. Redeemer. Dewordor</p></div>
+        </div>
+        <div class="prayer-line-box">
+          <div class="pl-tag">Prayer Line</div>
+          <p>Do you need prayer? Call us at <strong>0248 426 311</strong> and a member of our prayer team will be glad to pray with you. No request is too big or too small.</p>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=Ho/Titrinu,+Volta+Region,+Ghana&output=embed"
+            title="Map showing Faith Chapel location in Ho/Titrinu, Ghana"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form id="contact-form" onsubmit="return handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Ama Mensah" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 024 000 0000" required>
+          </div>
+          <div class="form-group">
+            <label for="reason">Reason for Contact</label>
+            <select id="reason" name="reason">
+              <option>General Enquiry</option>
+              <option>Prayer Request</option>
+              <option>Planning My First Visit</option>
+              <option>Ministry Information</option>
+              <option>Open Heavens Hour</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="send-btn">Send Message</button>
+          <div class="form-success" id="form-success">Thank you! We have received your message and will be in touch with you soon. God bless you.</div>
+          <div class="form-error" id="form-error"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><span>Faith Chapel</span> &middot; Ho/Titrinu, Volta Region &middot; Global Evangelical Church</p>
+    <p style="margin-top:0.4rem">Services: Wed,thur,Fri &amp; Sun &middot; 9:00 AM &nbsp;|&nbsp; <span>0248 426 311</span> &nbsp;|&nbsp; Lead Pastor: Rev. Raph. Ledo</p>
+    <p class="verse">&ldquo;A House of Prayer for All People&rdquo; &middot; Isaiah 56:7</p>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
